@@ -1,1 +1,1 @@
-Welcome to the video-recovery wiki!
+가속기 여름학교에 배운 내용 정리하기
